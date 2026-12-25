@@ -1,0 +1,13 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>FinBase Support</title>
+<style>body{font-family:system-ui;max-width:700px;margin:auto;padding:16px}div{white-space:pre-wrap;padding:10px;margin:8px 0;border-radius:8px;background:#f0f3f8}.u{background:#dbeafe}small{color:#555}form{display:flex;gap:8px}input{flex:1;padding:10px}</style>
+<h2>FinBase Support</h2><main id="log"></main>
+<form id="f"><input id="q" placeholder="Ask about FDs, UPI, cards, savings, loans, KYC" required minlength="2"><button>Send</button></form>
+<script>
+let previous="";
+const add=(t,c)=>{const d=document.createElement("div");d.textContent=t;d.className=c||"";log.append(d);d.scrollIntoView();return d};
+f.onsubmit=async e=>{e.preventDefault();const question=q.value;q.value="";add(question,"u");const d=add("Searching…");
+try{const r=await fetch("/api/chat",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({question,previous})});
+const j=await r.json();if(!r.ok)throw 0;d.textContent=j.answer.replace(/\*\*/g,"");previous=question;
+for(const s of j.sources){const m=document.createElement("small");m.textContent=`\n[${s.id}] ${s.source}, page ${s.page}: ${s.section}`;d.append(m)}}
+catch{d.textContent="Something went wrong. Please try again."}};
+</script>

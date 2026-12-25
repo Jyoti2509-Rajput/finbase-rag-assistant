@@ -1,0 +1,179 @@
+[
+ {
+  "q": "What is the minimum FD deposit?",
+  "source": "sample_1.pdf",
+  "expect": [
+   "1,000"
+  ]
+ },
+ {
+  "q": "What penalty applies if I break my FD before maturity?",
+  "source": "sample_1.pdf",
+  "expect": [
+   "1"
+  ]
+ },
+ {
+  "q": "Are deposits on FinBase insured, and up to what amount?",
+  "source": "sample_1.pdf",
+  "expect": [
+   "5,00,000"
+  ]
+ },
+ {
+  "q": "Does FinBase offer cryptocurrency trading?",
+  "source": "sample_1.pdf",
+  "expect": [
+   "not"
+  ]
+ },
+ {
+  "q": "How long does a failed UPI transaction take to be reversed?",
+  "source": "sample_2.pdf",
+  "expect": [
+   "T+2"
+  ]
+ },
+ {
+  "q": "What is the UPI limit in the first 24 hours after a PIN reset?",
+  "source": "sample_2.pdf",
+  "expect": [
+   "5,000"
+  ]
+ },
+ {
+  "q": "What compensation do I get if a UPI refund is delayed?",
+  "source": "sample_2.pdf",
+  "expect": [
+   "100"
+  ]
+ },
+ {
+  "q": "Does the Neo credit card have an annual fee?",
+  "source": "sample_3.pdf",
+  "expect": []
+ },
+ {
+  "q": "What is the annual fee of the Luxe card?",
+  "source": "sample_3.pdf",
+  "expect": [
+   "999"
+  ]
+ },
+ {
+  "q": "What interest is charged on unpaid credit card bills?",
+  "source": "sample_3.pdf",
+  "expect": [
+   "3.49"
+  ]
+ },
+ {
+  "q": "How is the minimum amount due calculated?",
+  "source": "sample_3.pdf",
+  "expect": [
+   "5%",
+   "250"
+  ]
+ },
+ {
+  "q": "Is there a minimum balance for the savings account?",
+  "source": "sample_4.pdf",
+  "expect": []
+ },
+ {
+  "q": "What is the savings interest rate up to 1 lakh?",
+  "source": "sample_4.pdf",
+  "expect": [
+   "3.50"
+  ]
+ },
+ {
+  "q": "What does a physical debit card cost?",
+  "source": "sample_4.pdf",
+  "expect": [
+   "199"
+  ]
+ },
+ {
+  "q": "What is the foreclosure charge before 24 months?",
+  "source": "sample_5.pdf",
+  "expect": [
+   "3%",
+   "18%"
+  ]
+ },
+ {
+  "q": "What is the foreclosure charge after 24 months?",
+  "source": "sample_5.pdf",
+  "expect": [
+   "1.5%"
+  ]
+ },
+ {
+  "q": "What is the cheque bounce fee on a personal loan?",
+  "source": "sample_5.pdf",
+  "expect": [
+   "500"
+  ]
+ },
+ {
+  "q": "What documents are accepted for KYC?",
+  "source": "sample_6.pdf",
+  "expect": [
+   "Aadhaar",
+   "PAN"
+  ]
+ },
+ {
+  "q": "What are the Video KYC agent hours?",
+  "source": "sample_6.pdf",
+  "expect": [
+   "9:00",
+   "8:00"
+  ]
+ },
+ {
+  "q": "What are the limits on a Minimum KYC account?",
+  "source": "sample_6.pdf",
+  "expect": [
+   "10,000"
+  ]
+ },
+ {
+  "q": "When does an account become inactive?",
+  "source": "sample_6.pdf",
+  "expect": [
+   "12"
+  ]
+ },
+ {
+  "q": "Does FinBase offer a home loan?",
+  "source": null,
+  "expect": []
+ },
+ {
+  "q": "Who won the last cricket world cup?",
+  "source": null,
+  "expect": []
+ },
+ {
+  "q": "What is the price of Bitcoin today?",
+  "source": null,
+  "expect": []
+ },
+ {
+  "q": "How long before a failed UPI payment is returned?",
+  "source": "sample_2.pdf",
+  "expect": [
+   "T+2"
+  ]
+ },
+ {
+  "q": "What is the UPI limit and what is the limit after PIN reset?",
+  "source": "sample_2.pdf",
+  "expect": [
+   "1,00,000",
+   "5,000"
+  ]
+ }
+]

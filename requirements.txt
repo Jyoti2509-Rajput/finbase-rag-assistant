@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pdfplumber
+fastembed
+faiss-cpu
+rank-bm25
+google-genai
+python-dotenv
+numpy
